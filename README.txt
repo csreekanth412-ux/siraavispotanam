@@ -1,0 +1,2 @@
+SIRAA VISPOTANAM — Website package
+Extract all files together. Open index.html in Chrome or Edge. Preview and PDF download are available per issue. For hosting, upload the extracted contents to a GitHub Pages repository. Admin.html is a local draft tool; export data.js and replace the repository file after verifying entries. It is not a secure online admin panel. Author index is not populated; source PDFs have legacy fonts. Covers are archive designs based on original pages. Google Fonts require internet.
